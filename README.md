@@ -15,6 +15,6 @@ assign to understand team collection and version controle
 - Markdown
 
   ## Branching Stratergy
-  -main: Stable code
-  -feature branches: individual code
+  - main: Stable code
+  - feature branches: individual code
   
