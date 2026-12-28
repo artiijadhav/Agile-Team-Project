@@ -14,7 +14,7 @@ assign to understand team collection and version controle
 - Agile Board
 - Markdown
 
-  ## Branching Stratergy
-  - main: Stable code
-  - feature branches: individual code
+## Branching Stratergy
+- main: Stable code
+- feature branches: individual code
   
